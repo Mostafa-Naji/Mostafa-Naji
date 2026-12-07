@@ -20,3 +20,7 @@ I’m a software engineer building full-stack applications and backend services 
 ## My first web project
 
 I built [Olation](https://github.com/Mostafa-Naji/olation-classic) to translate a sentence and look up unfamiliar words in one place. It’s where I learned to connect JavaScript to web APIs. I recently revisited it to handle missing dictionary entries and prevent slow responses from replacing newer results.
+
+## Contact
+
+[mostafanaji26@gmail.com](mailto:mostafanaji26@gmail.com)
