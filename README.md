@@ -31,3 +31,4 @@ I built [Olation](https://github.com/Mostafa-Naji/olation-classic) to translate 
 ## Contact
 
 [mostafanaji26@gmail.com](mailto:mostafanaji26@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/m0stafa-naji)
