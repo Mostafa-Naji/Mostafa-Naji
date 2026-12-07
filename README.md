@@ -1,5 +1,12 @@
 # Mostafa Naji
 
+## Start here
+
+- [VoiceFind](https://github.com/Mostafa-Naji/VoiceFind) — Large chat imports and resumable transcription.
+- [Boom Market POS](https://github.com/Mostafa-Naji/boom-market-pos-demo) — Offline checkout, stock allocation, and safe receipt retries.
+- [CodeLeb contribution](https://github.com/Mostafa-Naji/codeleb/pull/1) — Server-side grading, profile access, and regression tests.
+
+
 I’m a software engineer building full-stack applications and backend services with **TypeScript, React, Node.js, Python and SQL**. I’m especially interested in what happens when a connection drops, a request gets retried, or a long-running task has to resume.
 
 ## Selected work
